@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسمام | Tassamam Menu</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f7f3ee;
+color:#333;
+direction: rtl;
+}
+
+header{
+background:#3b2f2f;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+h1{margin:0;}
+h2{
+color:#3b2f2f;
+border-bottom:2px solid #ddd;
+padding-bottom:5px;
+margin-top:30px;
+}
+
+.container{
+padding:20px;
+max-width:900px;
+margin:auto;
+}
+
+.item{
+background:white;
+margin:8px 0;
+padding:10px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.en{
+color:#777;
+font-size:14px;
+direction:ltr;
+text-align:left;
+}
+
+section{
+margin-bottom:25px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>☕ كافتيريا تسمام</h1>
+<p>Tassamam Café Menu</p>
+</header>
+
+<div class="container">
+
+<!-- Hot Coffee -->
+<section>
+<h2>☕ قهوة ساخنة | Hot Coffee</h2>
+<div class="item">لاتيه <div class="en">Latte</div></div>
+<div class="item">كابتشينو <div class="en">Cappuccino</div></div>
+<div class="item">موكا <div class="en">Mocha</div></div>
+<div class="item">سبانش لاتيه <div class="en">Spanish Latte</div></div>
+<div class="item">كاراميل ماكياتو <div class="en">Caramel Macchiato</div></div>
+<div class="item">لاتيه فانيلا <div class="en">Vanilla Latte</div></div>
+<div class="item">قهوة تركية <div class="en">Turkish Coffee</div></div>
+</section>
+
+<!-- Hot Drinks -->
+<section>
+<h2>☕ مشروبات ساخنة | Hot Drinks</h2>
+<div class="item">هوت شوكوليت <div class="en">Hot Chocolate</div></div>
+<div class="item">وايت هوت شوكوليت <div class="en">White Hot Chocolate</div></div>
+<div class="item">شاي ماسالا <div class="en">Masala Tea</div></div>
+<div class="item">حليب بالتوابل <div class="en">Spiced Milk</div></div>
+<div class="item">شاي بنكهات <div class="en">Flavored Tea (Cherry / Strawberry / Green Tea...)</div></div>
+<div class="item">ميلو <div class="en">Milo</div></div>
+<div class="item">متة <div class="en">Mate</div></div>
+<div class="item">كمون وليمون <div class="en">Lemon & Cumin</div></div>
+<div class="item">زهورات <div class="en">Herbal Tea</div></div>
+</section>
+
+<!-- Iced Coffee -->
+<section>
+<h2>🧊 قهوة باردة | Iced Coffee</h2>
+<div class="item">آيس كوفي <div class="en">Iced Latte</div></div>
+<div class="item">آيس موكا <div class="en">Iced Mocha</div></div>
+<div class="item">كاراميل لاتيه <div class="en">Caramel Latte</div></div>
+<div class="item">آيس فانيلا لاتيه <div class="en">Iced Vanilla Latte</div></div>
+<div class="item">آيس ميلو <div class="en">Iced Milo</div></div>
+</section>
+
+<!-- Cold Drinks -->
+<section>
+<h2>🧃 عصائر ومشروبات باردة | Cold Drinks</h2>
+<div class="item">برتقال <div class="en">Orange Juice</div></div>
+<div class="item">برتقال وجزر <div class="en">Orange & Carrot</div></div>
+<div class="item">أناناس <div class="en">Pineapple</div></div>
+<div class="item">مانغو <div class="en">Mango</div></div>
+<div class="item">أناناس بلو <div class="en">Pineapple Blue</div></div>
+<div class="item">مانغو غراندين <div class="en">Mango Grenadine</div></div>
+<div class="item">بلو هاواي <div class="en">Blue Hawaii</div></div>
+<div class="item">بلو إنيرجي <div class="en">Blue Energy Drink</div></div>
+<div class="item">كولا <div class="en">Cola</div></div>
+<div class="item">سفن <div class="en">7UP</div></div>
+<div class="item">سفن ليمون <div class="en">7UP Lemon</div></div>
+<div class="item">سفن بلو <div class="en">7UP Blue</div></div>
+<div class="item">سفن غراندين <div class="en">7UP Grenadine</div></div>
+<div class="item">جاك <div class="en">Jack Energy Drink</div></div>
+<div class="item">فريز <div class="en">Strawberry</div></div>
+<div class="item">فريز وحليب <div class="en">Strawberry Milk</div></div>
+<div class="item">موز وحليب <div class="en">Banana Milk</div></div>
+</section>
+
+<!-- Milkshakes -->
+<section>
+<h2>🥤 ميلك شيك | Milkshakes</h2>
+<div class="item">شوكولا <div class="en">Chocolate</div></div>
+<div class="item">فريز <div class="en">Strawberry</div></div>
+<div class="item">تشيز كيك <div class="en">Cheesecake</div></div>
+<div class="item">سيريلاك <div class="en">Cereal</div></div>
+<div class="item">فانيلا <div class="en">Vanilla</div></div>
+</section>
+
+<!-- Shisha -->
+<section>
+<h2>💨 أراكيل | Shisha</h2>
+<div class="item">تفاحتين <div class="en">Double Apple</div></div>
+<div class="item">لوف <div class="en">Love</div></div>
+<div class="item">بولو <div class="en">Bolo</div></div>
+<div class="item">عنب <div class="en">Grape</div></div>
+</section>
+
+</div>
+
+</body>
+</html>
